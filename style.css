@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    grid-template-rows: repeat(3,1fr);
+    gap: 5px;
+}
+
+.box {
+    background-color: aqua;
+}
+#first {
+    grid-column: span 2;
+    background-image:url(https://i.pinimg.com/736x/a8/4a/a6/a84aa6a53244e0f17a66dca3f702db43.jpg) ;
+    background-position: center;
+}
+#second {
+    grid-column: span 2;
+    background-image: url(https://i.pinimg.com/736x/1b/f9/c3/1bf9c3dc77e49ccc71745a00bb064f59.jpg);
+    background-position: center;
+    background-position-y:1000px ;
+    back;
+}
+#third {
+    grid-column: span 2;
+    background-image: url(https://i.pinimg.com/736x/a8/77/68/a877688ad798cd259f1441d44ce39ad3.jpg);
+    background-position: center;
+    background-position-y:900px ;
+}
+#fourth {
+    background-image: url(https://i.pinimg.com/736x/07/13/38/07133831403ef7764b983ac50944cef0.jpg);
+    background-position: center;
+    
+}
+#five {
+    background-image: url(https://i.pinimg.com/736x/e5/bf/4c/e5bf4cd96009dff31dc2887f6ffba0a9.jpg);
+    background-position: center;
+ background-position-y:1050px ;
+
+}
+#six {
+    grid-column: span 2;
+    background-image: url(https://i.pinimg.com/736x/62/27/e8/6227e84d0eca56a0167dca36092c4a50.jpg);
+    background-position: center;
+    background-position-y:1050px ;
+}
+#seven {
+    grid-column: span 2;
+    background-image: url(https://i.pinimg.com/1200x/1c/70/9d/1c709dec2a3306f432b3809870e43ead.jpg);background-position: center;
+    
+}
+#eight {
+    grid-column: span 3;
+    background-image: url(https://i.pinimg.com/736x/26/c6/71/26c671157175cde915e10e25df4a7e2a.jpg);background-position: center;
+    background-position-y:950px ;
+}
+#nine {
+    background-image: url(https://i.pinimg.com/736x/e9/90/c0/e990c052559ff4e2f48f952c19925686.jpg);background-position: center;
+    background-position-y:1000px ;
+
+}
+#ten {
+    background-image: url(https://i.pinimg.com/736x/87/18/74/871874e1618a3a44dcc295c62643f887.jpg);background-position: center;
+    background-position-y:1000px ;
+
+}
+#eleven {
+  background-image: url(https://i.pinimg.com/736x/fd/20/0a/fd200ac2de29dc2da1e78347fd95d427.jpg);background-position: center;
+  background-position-y:1000px ;
+}
